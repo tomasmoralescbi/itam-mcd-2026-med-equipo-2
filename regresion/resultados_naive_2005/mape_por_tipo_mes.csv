@@ -1,0 +1,4 @@
+modelo,Diciembre,Enero,Resto
+Naive,4.6,1.99,3.05
+SARIMA,3.11,1.84,3.3
+SARIMAX,3.96,2.45,3.9

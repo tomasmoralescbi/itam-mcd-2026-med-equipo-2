@@ -1,0 +1,7 @@
+,0
+SARIMA,"((0, 1, 0), (1, 0, 1, 12))"
+SARIMAX dic,"((0, 1, 0), (1, 0, 1, 12))"
+SARIMAX dic+IMSS,"((2, 1, 2), (1, 0, 1, 12))"
+SARIMAX dic+IMSS+ventas,"((0, 1, 0), (1, 0, 0, 12))"
+SARIMAX 4 exóg. (original),"((0, 1, 0), (1, 0, 1, 12))"
+SARIMAX oráculo IMSS+ventas,"((0, 1, 0), (1, 0, 1, 12))"

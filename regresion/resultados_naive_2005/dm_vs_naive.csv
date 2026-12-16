@@ -1,0 +1,11 @@
+,p_DM_vs_Naive
+SARIMA,0.545
+ETS,0.391
+SARIMAX,0.401
+Random Forest,0.375
+Ridge,0.194
+Naive estacional,0.206
+Theta,0.006
+ARIMAX,0.022
+ARIMA,0.113
+Naive + deriva,0.085

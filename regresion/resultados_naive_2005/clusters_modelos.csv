@@ -1,0 +1,12 @@
+modelo,cluster
+ARIMA,1
+ARIMAX,1
+ETS,0
+Naive,0
+Naive + deriva,1
+Naive estacional,0
+Random Forest,0
+Ridge,0
+SARIMA,0
+SARIMAX,0
+Theta,0

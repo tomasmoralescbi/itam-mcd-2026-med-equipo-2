@@ -1,0 +1,11 @@
+modelo,MAPE,MAE,RMSE,sesgo_pct,despliegable
+SARIMA sin deriva,2.759,14.017,20.608,1.214,True
+SARIMA,3.054,15.385,23.423,2.162,True
+Naive,3.089,16.404,20.356,-0.635,True
+ETS,3.152,16.795,20.503,-1.311,True
+SARIMAX dic sin deriva,3.405,18.115,22.38,-1.367,True
+SARIMAX dic+IMSS,3.618,18.487,23.602,2.89,True
+SARIMAX oráculo IMSS+ventas,3.772,19.252,25.668,2.371,False
+SARIMAX dic,4.091,20.83,27.099,2.816,True
+SARIMAX dic+IMSS+ventas,4.416,22.421,29.155,3.193,True
+SARIMAX 4 exóg. (original),4.618,23.499,30.604,2.406,True

@@ -1,0 +1,11 @@
+variable,coef_x,p_x,dic_con_control,pct_dic_explicado,pct_ene_explicado,R2
+Empleo formal (IMSS),-0.9772,0.1417,0.0521,22.5107,-5.8926,0.4075
+Bolsa: IPC BMV,0.0789,0.0196,0.0659,1.9304,0.7222,0.4093
+Actividad económica (IGAE),-0.0316,0.7263,0.0666,0.8899,-3.2378,0.4001
+Confianza del consumidor,0.0004,0.8771,0.0669,0.5183,0.3651,0.3996
+Tipo de cambio FIX,0.1349,0.0725,0.0673,-0.0816,1.1608,0.41
+Precios: INPC,-0.2012,0.7614,0.0676,-0.5428,1.0813,0.3997
+Desocupación urbana,0.0011,0.8208,0.0676,-0.5794,-1.8404,0.3995
+Tasa TIIE 28d,-0.0159,0.0885,0.0681,-1.27,0.7923,0.4074
+Días hábiles del mes,-0.0011,0.1985,0.0683,-1.5318,2.4805,0.4029
+Precios: subyacente,-3.2511,0.0004,0.0711,-5.8141,8.2421,0.417

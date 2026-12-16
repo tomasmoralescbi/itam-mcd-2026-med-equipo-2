@@ -1,0 +1,15 @@
+ventana,modelo,variable,coef,p_valor
+2005,SARIMAX dic,diciembre,0.0166,0.0
+2005,SARIMAX dic sin deriva,diciembre,0.0167,0.0
+2005,SARIMAX dic+IMSS,diciembre,0.0162,0.0
+2005,SARIMAX dic+IMSS,imss_l12,-0.0719,0.2478
+2005,SARIMAX dic+IMSS+ventas,diciembre,0.0044,0.1455
+2005,SARIMAX dic+IMSS+ventas,imss_l12,-0.1123,0.0472
+2005,SARIMAX dic+IMSS+ventas,ventas_l12,0.0211,0.0004
+2005,SARIMAX 4 exóg. (original),dias_laborales,-0.0028,0.0048
+2005,SARIMAX 4 exóg. (original),diciembre,0.0168,0.0
+2005,SARIMAX 4 exóg. (original),tiie_l12,0.0144,0.3189
+2005,SARIMAX 4 exóg. (original),infl_l12,0.0019,0.6608
+2005,SARIMAX oráculo IMSS+ventas,diciembre,0.0217,0.0
+2005,SARIMAX oráculo IMSS+ventas,imss_0,-0.0809,0.1339
+2005,SARIMAX oráculo IMSS+ventas,ventas_0,-0.0194,0.0013

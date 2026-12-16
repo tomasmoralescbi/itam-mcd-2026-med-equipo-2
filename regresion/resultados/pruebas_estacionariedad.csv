@@ -1,0 +1,5 @@
+serie,ADF p-valor,KPSS p-valor,conclusión
+log(y),0.7718511585904287,0.01,no estacionaria
+Δ log(y),3.874913370197029e-30,0.1,estacionaria
+Δ12 log(y),0.05013775750150711,0.1,no estacionaria
+Δ Δ12 log(y),1.6234066356265418e-13,0.1,estacionaria

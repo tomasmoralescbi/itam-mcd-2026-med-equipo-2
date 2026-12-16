@@ -1,0 +1,13 @@
+variable,coef_x,p_x,dic_con_control,pct_dic_explicado,pct_ene_explicado,R2
+Empleo formal (IMSS),-1.4854,0.0261,0.0258,46.6284,-9.7465,0.3818
+Consumo: ventas minoristas,0.099,0.1358,0.0364,24.6455,48.6909,0.3857
+Bolsa: IPC BMV,0.0488,0.2478,0.0477,1.2508,-0.7239,0.3602
+Actividad económica (IGAE),-0.0227,0.8299,0.0478,1.1205,-2.5356,0.3568
+Tipo de cambio FIX,0.1906,0.0226,0.0482,0.2665,3.0549,0.385
+Desocupación urbana,-0.0001,0.9918,0.0483,0.0334,0.0798,0.3563
+Días hábiles del mes,-0.0001,0.9034,0.0484,-0.2505,0.2418,0.3563
+Confianza del consumidor,-0.001,0.6879,0.049,-1.3452,-1.0441,0.3582
+Precios: INPC,-0.5665,0.4388,0.0493,-1.9994,3.3232,0.3603
+Tasa objetivo Banxico,-0.0162,0.0955,0.0496,-2.682,1.5164,0.366
+Tasa TIIE 28d,-0.0177,0.0758,0.0497,-2.825,1.991,0.3679
+Precios: subyacente,-2.5557,0.0037,0.0516,-6.7282,6.6843,0.3734
